@@ -1,9 +1,20 @@
 # Disclaimer
 
-Experimental. We are just trying this.
+**Experimental only. Not a product.**
 
-This page is a reading of a note. A number here is not the truth. A price print is a print from the hour it was taken. A testnet count is a testnet count. Mainnet is a different run, and this page does not claim one.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-Nothing here is financial, trading, legal, or security advice. Nothing here is a request to congest a network, to trade a token, or to change a protocol. Testnet-10 coins have no market price. Do not treat a fee table as a plan.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-Intentions are good. The thought process is questionable.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
